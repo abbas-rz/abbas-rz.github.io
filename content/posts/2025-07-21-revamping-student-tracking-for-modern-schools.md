@@ -18,7 +18,7 @@ series: {}
 
 Say goodbye to tangled attendance sheets and clunky tools—Stutra is the classroom app that lets you log, manage, and monitor every student's status in real time. Designed for teachers, Stutra’s interface is clean, cloud-powered, and mobile-ready. Mark attendance, note activities, jot down private remarks, or instantly request a students presence from your phone or laptop.
 
-~~**Try it now:**~~ no longer hosted
+**Try it now:** [stutra.vercel.app](https://stutra.vercel.app) · [source](https://github.com/abbas-rz/Stutra)
 
 ---
 

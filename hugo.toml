@@ -15,8 +15,8 @@ style = "github-dark"
 
 [params]
   author = "Abbas Raza"
-  info = "Tech. Music. Philosophy."
-  description = "Ctrl-Shift-Abbas: Abbas' digital playground"
+  info = ["Student AI & systems engineer. I ship things people use.", "Robotics · developer tools · web apps · music"]
+  description = "Abbas Raza: student AI and systems engineer. Projects, robotics and writing."
   keywords = "tech, music, philosophy, blog, personal"
   avatarurl = "images/avatar.jpg"
 
@@ -73,8 +73,18 @@ style = "github-dark"
 
 # Menu links
 [[menu.main]]
-  name = "Blog"
+  name = "Projects"
   weight = 1
+  url  = "projects/"
+
+[[menu.main]]
+  name = "About"
+  weight = 2
+  url  = "about/"
+
+[[menu.main]]
+  name = "Blog"
+  weight = 3
   url  = "posts/"
 [sitemap]
   filename = "sitemap.xml"
