@@ -8,6 +8,22 @@ Things I've built, newest and strongest first. Everything has a link: code, a li
 
 ---
 
+## Solasaw: SAT prep for Indian students aiming at 1600 *(building now)*
+**Next.js 16 · React 19 · Supabase · Claude API** · [Live](https://solasaw.vercel.app)
+
+Self-paced digital SAT prep with lessons for every skill, adaptive practice, and an error log that tells you what to drill next, all planned around Indian board exams. It starts with a free full-length diagnostic. The question bank is screened by an AI pipeline: Claude re-solves every imported question without the answer key, and only questions that pass reach students. I scored 1500 (790 Math) myself, so I'm building the prep I wanted.
+
+---
+
+## Finarc Labs: ERP for GENETCO + Clearlane
+**TypeScript · Prisma · Railway · MCP** · [clearlane.eu](https://www.clearlane.eu)
+
+This was engineering work at Finarc Labs on two products:
+- **GENETCO ERP:** a production ERP for a client in Oman. I built the CRM pipeline, quotations (money stored as integer baisa) and an **MCP server with OAuth**, so the client's staff can operate the ERP through an LLM.
+- **[Clearlane](https://www.clearlane.eu):** EUDR compliance SaaS for EU importers. It turns messy supplier geodata into an EU deforestation-regulation filing that holds up, auto-repairing plot boundaries and flagging spec violations.
+
+---
+
 ## lyricvid: Spotify lyric videos from one command
 **Python · Chrome DevTools Protocol · rrweb · ffmpeg** · [GitHub](https://github.com/abbas-rz/lyricvid) · [write-up](/posts/2026-12-04-lyricvid/)
 
@@ -45,15 +61,9 @@ This was the software stack for our team's robot at the ITU IHFC AI for Good nat
 
 ---
 
-## AI Career Pathway: 🥇 1st place, DPSGBN web dev competition
-**TypeScript** · [Live](https://a-icareer-pathway.vercel.app) · [GitHub](https://github.com/abbas-rz/AIcareerPathway)
-
-An AI tool that generates a personalised career pathway.
-
----
-
 ## More
 
+- **[AI Career Pathway](https://a-icareer-pathway.vercel.app)**: generates a personalised career pathway with AI.
 - **[Spicetify Spotify Downloader](https://github.com/abbas-rz/Spicetify-Spotify-Downloader)** (⭐ 25): turns on Spotify's playlist download button with a Spicetify extension.
 - **[SAT Duel Bot](https://github.com/abbas-rz/SAT-Duel-Bot)**: a Discord bot for real-time SAT question duels using official College Board questions, with a live leaderboard.
 - **[ImitationReplay](https://github.com/abbas-rz/ImitationReplay)**: records human demonstrations in Gym/Gymnasium and exports research-ready trajectory datasets for imitation learning.
