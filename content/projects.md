@@ -2,6 +2,8 @@
 title: "Projects"
 description: "Things I've built and shipped: developer tools, robotics, web apps and AI."
 date: 2026-12-04
+hideMeta: true
+ShowBreadCrumbs: false
 ---
 
 Things I've built, newest and strongest first. Everything has a link: code, a live demo, or both.

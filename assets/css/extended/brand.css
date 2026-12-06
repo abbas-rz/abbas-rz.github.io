@@ -1,0 +1,26 @@
+/* Brand overrides via PaperMod's official assets/css/extended/ hook. Theme files stay stock. */
+:root[data-theme="dark"] {
+  --theme: #000000;
+  --entry: #0d0d0d;
+  --primary: #f2f2f2;
+  --secondary: #9a9a9a;
+  --tertiary: #262626;
+  --content: #d6d6d6;
+  --code-block-bg: #0d0d0d;
+  --code-bg: #0d0d0d;
+  --border: #262626;
+  --accent: #d40000;
+  --accent-text: #ff4d3d;
+}
+body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif; }
+.logo a, #menu, .post-meta, .breadcrumbs, code, pre { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
+.logo a::before { content: "> "; color: var(--accent-text); }
+#menu a:hover, #menu .active { color: var(--accent-text); }
+.post-content a, .profile span a { color: var(--accent-text); box-shadow: none; text-decoration: underline; text-underline-offset: 3px; }
+.profile .profile_inner h1 { font-weight: 700; letter-spacing: -0.03em; font-size: 2.6rem; }
+.profile img { border-radius: 50%; }
+.profile .button { border-radius: 999px; background: transparent; border: 1px solid var(--border); }
+.profile .button:first-child { background: var(--accent); border-color: var(--accent); color: #fff; }
+.profile .button:hover { border-color: var(--accent); }
+.social-icons a:hover svg { color: var(--accent-text); }
+.post-entry:hover { border-color: var(--accent); }

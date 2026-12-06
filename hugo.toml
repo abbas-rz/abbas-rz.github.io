@@ -1,92 +1,87 @@
-baseURL = 'https://abbas.is-a.dev/'
-languageCode = 'en-us'
-title = 'Ctrl-Shift-Abbas'
-theme = 'ananke'
+baseURL = "https://abbas.is-a.dev/"
+languageCode = "en-us"
+title = "Abbas Raza"
+theme = "PaperMod"
 
 [pagination]
-pagerSize = 20
+  pagerSize = 10
 
-[services]
-  [services.disqus]
-    shortname = 'ablog-4'
-
-[markup.highlight]
-style = "github-dark"
-
-[params]
-  author = "Abbas Raza"
-  info = ["Student AI & systems engineer. I ship things people use.", "Building Solasaw · ex-Finarc Labs · Ashoka CS admit"]
-  description = "Abbas Raza: student AI and systems engineer. Projects, robotics and writing."
-  keywords = "tech, music, philosophy, blog, personal"
-  avatarurl = "images/avatar.jpg"
-
-  faviconSVG = "/img/favicon.svg"
-  favicon_32 = "/img/favicon-32x32.png"
-  favicon_16 = "/img/favicon-16x16.png"
-
-  since = 2024
-
-  enableTwemoji = true
-  colorScheme = "auto"
-  hidecolorschemetoggle = false
+[markup.goldmark.renderer]
+  unsafe = true
 
 [taxonomies]
   category = "categories"
-  series = "series"
   tag = "tags"
-  author = "authors"
+  series = "series"
 
-# Social links
-[[params.social]]
-  name = "Github"
-  icon = "fa-brands fa-github fa-2x"
-  weight = 1
-  url = "https://github.com/abbas-rz/"
-
-[[params.social]]
-  name = "Bluesky"
-  icon = "fa-brands fa-bluesky fa-2x"
-  weight = 3
-  url = "https://bsky.app/profile/4bbxs.bsky.social"
-
-[[params.social]]
-  name = "Instagram"
-  icon = "fa-brands fa-instagram fa-2x"
-  weight = 3
-  url = "https://www.instagram.com/4bbvs/"
-
-[[params.social]]
-  name = "Discord"
-  icon = "fa-brands fa-discord fa-2x"
-  weight = 3
-  url = "https://discord.com/users/4bbxs"
-[[params.social]]
-  name = "Linkedin"
-  icon = "fa-brands fa-linkedin fa-2x"
-  weight = 3
-  url = "https://linkedin.com/in/abbas-raza-7b8516218"
-[[params.social]]
-  name = "Email"
-  icon = "fa fa-envelope fa-2x"
-  weight = 3
-  url = "mailto:Reach@abbas.is-a.dev?body=referred%20to%20by%20the%20website"
-
-# Menu links
-[[menu.main]]
-  name = "Projects"
-  weight = 1
-  url  = "projects/"
-
-[[menu.main]]
-  name = "About"
-  weight = 2
-  url  = "about/"
-
-[[menu.main]]
-  name = "Blog"
-  weight = 3
-  url  = "posts/"
 [sitemap]
   filename = "sitemap.xml"
   changefreq = "weekly"
   priority = 0.5
+
+[params]
+  env = "production"
+  author = "Abbas Raza"
+  description = "Abbas Raza: student AI and systems engineer. Projects, robotics and writing."
+  keywords = ["Abbas Raza", "AI", "robotics", "software engineer", "Solasaw", "portfolio"]
+  images = ["images/og.png"]
+  defaultTheme = "dark"
+  disableThemeToggle = true
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+  [params.assets]
+    favicon = "/favicon.ico"
+    favicon16x16 = "/favicon-16x16.png"
+    favicon32x32 = "/favicon-32x32.png"
+    apple_touch_icon = "/apple-touch-icon.png"
+
+  [params.profileMode]
+    enabled = true
+    title = "Abbas Raza"
+    subtitle = "Student AI & systems engineer.<br>Building Solasaw · ex-Finarc Labs · Ashoka CS admit · SAT 1500"
+    imageUrl = "/images/avatar.jpg"
+    imageWidth = 140
+    imageHeight = 140
+    imageTitle = "Abbas Raza"
+    [[params.profileMode.buttons]]
+      name = "Projects"
+      url = "/projects/"
+    [[params.profileMode.buttons]]
+      name = "About"
+      url = "/about/"
+    [[params.profileMode.buttons]]
+      name = "Writing"
+      url = "/posts/"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/abbas-rz"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://linkedin.com/in/abbas-raza-7b8516218"
+  [[params.socialIcons]]
+    name = "youtube"
+    url = "https://www.youtube.com/@dabbasthegreat"
+  [[params.socialIcons]]
+    name = "instagram"
+    url = "https://www.instagram.com/4bbvs/"
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:reach@abbas.is-a.dev"
+
+[[menu.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 1
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 2
+[[menu.main]]
+  name = "Writing"
+  url = "/posts/"
+  weight = 3
