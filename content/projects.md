@@ -59,7 +59,7 @@ I designed, built and deployed it at my school: **22 faculty, 272 students acros
 ## IHFC robot toolkit: 🥉 3rd in India, ITU AI for Good 2025
 **Python · Pygame · ESP32** · [GitHub](https://github.com/abbas-rz/codelotus)
 
-This was the software stack for our team's robot at the ITU IHFC AI for Good national finals, where the team placed third in India. It includes an arena path designer, a pure-pursuit path follower, a live telemetry dashboard and a full physics simulator, so we could test without hardware. I'm Chief AI & Software Engineer at Valley Boys Robotics.
+I led the software and autonomy stack for our team's robot (odometry + PID path following, dynamic path planning) at the ITU IHFC AI for Good national finals, where the team placed third in India. It includes an arena path designer, a pure-pursuit path follower, a live telemetry dashboard and a full physics simulator, so we could test without hardware. I'm Chief AI & Software Engineer at Valley Boys Robotics.
 
 ---
 
