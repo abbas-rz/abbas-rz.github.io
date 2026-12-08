@@ -10,8 +10,8 @@ I'm Abbas, a student engineer. I like taking an idea all the way from a prototyp
 
 ## Now
 
-- **Building [Solasaw](https://solasaw.vercel.app):** digital SAT prep for Indian students aiming at 1600.
-- **Admitted to Ashoka University** for Computer Science.
+- **Building [Solasaw](https://solasaw.com):** digital SAT prep for Indian students aiming at 1600.
+- **Accepted to Ashoka University** for Computer Science.
 
 ## Highlights
 
@@ -36,7 +36,7 @@ I'm Abbas, a student engineer. I like taking an idea all the way from a prototyp
 ## Academics
 
 - **SAT: 1500** (790 Math, 99th percentile · 710 Reading & Writing, 94th percentile)
-- **Admitted, Ashoka University:** Computer Science
+- **Accepted, Ashoka University:** Computer Science
 - **CBSE Class X** (Lotus Valley International School, 2025): 93.4%, Scholar Badge, 100% in Artificial Intelligence (subject topper)
 
 ## Work with me / say hi

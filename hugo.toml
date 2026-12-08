@@ -42,7 +42,7 @@ theme = "PaperMod"
   [params.profileMode]
     enabled = true
     title = "Abbas Raza"
-    subtitle = "Student AI & systems engineer.<br>Building Solasaw · ex-Finarc Labs · Ashoka CS admit · SAT 1500"
+    subtitle = "Student AI & systems engineer.<br>Building Solasaw · ex-Finarc Labs · Ashoka CS offer · SAT 1500"
     imageUrl = "/images/avatar.jpg"
     imageWidth = 140
     imageHeight = 140

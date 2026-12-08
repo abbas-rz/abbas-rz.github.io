@@ -11,7 +11,7 @@ Things I've built, newest and strongest first. Everything has a link: code, a li
 ---
 
 ## Solasaw: SAT prep for Indian students aiming at 1600 *(building now)*
-**Next.js 16 · React 19 · Supabase · Claude API** · [Live](https://solasaw.vercel.app)
+**Next.js 16 · React 19 · Supabase · Claude API** · [Live](https://solasaw.com)
 
 Self-paced digital SAT prep with lessons for every skill, adaptive practice, and an error log that tells you what to drill next, all planned around Indian board exams. It starts with a free full-length diagnostic. The question bank is screened by an AI pipeline: Claude re-solves every imported question without the answer key, and only questions that pass reach students. I scored 1500 (790 Math) myself, so I'm building the prep I wanted.
 
