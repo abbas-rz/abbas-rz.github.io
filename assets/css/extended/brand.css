@@ -24,3 +24,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "
 .profile .button:hover { border-color: var(--accent); }
 .social-icons a:hover svg { color: var(--accent-text); }
 .post-entry:hover { border-color: var(--accent); }
+
+/* Text selection in the Ferrari-red accent */
+::selection { background: var(--accent); color: #fff; }
