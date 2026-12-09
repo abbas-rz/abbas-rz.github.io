@@ -42,7 +42,7 @@ You point an AI agent at your own app. It does the Recon → Attack → Prove lo
 
 ---
 
-## raaz: end-to-end encrypted space for couples
+## raaz: end-to-end encrypted private chat
 **TypeScript · React · Cloudflare Workers + Durable Objects · PWA** · [GitHub](https://github.com/abbas-rz/raaz)
 
 Chat, view-once snaps and "where are you?" pings, end-to-end encrypted, with no accounts. You pair with a 6-digit code and an emoji safety check.
