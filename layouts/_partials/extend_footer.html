@@ -1,0 +1,29 @@
+{{- if .IsHome }}
+<script>
+(function () {
+  var root = document.documentElement;
+  if (!root.classList.contains("intro")) return;
+  var h1 = document.querySelector(".profile_inner h1");
+  if (!h1) return;
+  var name = h1.textContent.trim();
+  h1.setAttribute("aria-label", name);
+  h1.textContent = "";
+  var prompt = document.createElement("span");
+  prompt.className = "intro-prompt";
+  prompt.setAttribute("aria-hidden", "true");
+  prompt.textContent = "> ";
+  var text = document.createElement("span");
+  text.setAttribute("aria-hidden", "true");
+  var cursor = document.createElement("span");
+  cursor.className = "intro-cursor";
+  cursor.setAttribute("aria-hidden", "true");
+  h1.append(prompt, text, cursor);
+  var i = 0;
+  setTimeout(function type() {
+    text.textContent = name.slice(0, ++i);
+    if (i < name.length) setTimeout(type, 55 + Math.random() * 45);
+    else setTimeout(function () { cursor.classList.add("intro-cursor-done"); }, 1600);
+  }, 350);
+})();
+</script>
+{{- end }}

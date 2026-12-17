@@ -1,0 +1,23 @@
+{{- define "main" }}
+<div class="term404">
+  <div class="term404-bar"><span></span><span></span><span></span><em>bash — 404</em></div>
+  <div class="term404-body">
+    <p class="l1"><b>abbas@is-a.dev</b>:<i>~</i>$ cd <span id="t404-path">/this-page</span></p>
+    <p class="l2 err">bash: cd: <span id="t404-path2">/this-page</span>: No such file or directory</p>
+    <p class="l3"><b>abbas@is-a.dev</b>:<i>~</i>$ ls</p>
+    <p class="l4 ls">
+      {{- range site.Menus.main }}<a href="{{ .URL }}">{{ .Name | lower }}/</a>{{ end -}}
+    </p>
+    <p class="l5"><b>abbas@is-a.dev</b>:<i>~</i>$ <a href="{{ site.Home.RelPermalink }}">cd ~</a><span class="term404-cursor"></span></p>
+  </div>
+</div>
+<p class="term404-note">404: that page doesn't exist (or it moved). Try one of the folders above.</p>
+<script>
+(function () {
+  var p = decodeURIComponent(location.pathname).replace(/\/$/, "") || "/";
+  if (p.length > 40) p = p.slice(0, 37) + "...";
+  document.getElementById("t404-path").textContent = p;
+  document.getElementById("t404-path2").textContent = p;
+})();
+</script>
+{{- end }}{{/* end main */ -}}

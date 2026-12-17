@@ -1,0 +1,17 @@
+{{- /* GoatCounter: private, cookieless analytics. Set params.goatcounter in hugo.toml. Only loads in production builds, so local previews aren't counted. */ -}}
+{{- with site.Params.goatcounter }}{{ if hugo.IsProduction }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{{- end }}{{ end -}}
+{{- /* Homepage intro: flag it before first paint so nothing flashes. Once per browser session; skipped for reduced motion. */ -}}
+{{- if .IsHome }}
+<script>
+(function () {
+  try {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (sessionStorage.getItem("introSeen")) return;
+    sessionStorage.setItem("introSeen", "1");
+  } catch (e) { return; }
+  document.documentElement.classList.add("intro");
+})();
+</script>
+{{- end }}

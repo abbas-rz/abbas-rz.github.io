@@ -1,5 +1,5 @@
 baseURL = "https://abbas.is-a.dev/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Abbas Raza"
 theme = "PaperMod"
 
@@ -32,6 +32,8 @@ theme = "PaperMod"
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  # GoatCounter site code (the part before .goatcounter.com). Empty = analytics off.
+  goatcounter = ""
 
   [params.assets]
     favicon = "/favicon.ico"

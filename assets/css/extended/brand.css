@@ -27,3 +27,41 @@ body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "
 
 /* Text selection in the Ferrari-red accent */
 ::selection { background: var(--accent); color: #fff; }
+
+/* Homepage intro (class set in extend_head.html; once per session, never with reduced motion) */
+@keyframes intro-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes intro-avatar { from { opacity: 0; transform: scale(.85); box-shadow: 0 0 0 0 rgba(212,0,0,.7); } 60% { opacity: 1; transform: scale(1); box-shadow: 0 0 0 10px rgba(212,0,0,0); } to { opacity: 1; transform: none; box-shadow: 0 0 0 0 rgba(212,0,0,0); } }
+@keyframes intro-blink { 50% { opacity: 0; } }
+.intro .profile img { animation: intro-avatar .7s cubic-bezier(.2,.8,.2,1) both; }
+.intro .profile_inner > span,
+.intro .profile .social-icons,
+.intro .profile .buttons { animation: intro-rise .5s cubic-bezier(.2,.8,.2,1) both; }
+.intro .profile_inner > span { animation-delay: 1s; }
+.intro .profile .social-icons { animation-delay: 1.15s; }
+.intro .profile .buttons { animation-delay: 1.3s; }
+.intro-prompt { color: var(--accent-text); font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-weight: 400; }
+.intro-cursor { display: inline-block; width: .5em; height: .9em; margin-left: .08em; vertical-align: -.08em; background: var(--accent); animation: intro-blink 1s steps(1) infinite; }
+.intro-cursor-done { animation: none; opacity: 0; transition: opacity .4s; }
+
+/* 404: a terminal that can't find the page */
+.term404 { margin: 12vh auto 0; max-width: 620px; border: 1px solid var(--border); border-radius: 10px; background: var(--entry); overflow: hidden; font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-size: 15px; }
+.term404-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+.term404-bar span { width: 11px; height: 11px; border-radius: 50%; background: var(--tertiary); }
+.term404-bar span:first-child { background: var(--accent); }
+.term404-bar em { margin-left: auto; margin-right: auto; padding-right: 50px; font-style: normal; font-size: 12px; color: var(--secondary); }
+.term404-body { padding: 16px 18px 18px; color: var(--content); }
+.term404-body p { margin: 0 0 6px; white-space: pre-wrap; word-break: break-all; }
+.term404-body b { color: var(--accent-text); font-weight: 400; }
+.term404-body i { font-style: normal; color: var(--secondary); }
+.term404-body .err { color: var(--secondary); }
+.term404-body .ls a { margin-right: 18px; color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.term404-body a:hover { color: var(--accent-text); }
+.term404-body .l5 a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.term404-cursor { display: inline-block; width: .55em; height: 1.05em; margin-left: 4px; vertical-align: -.2em; background: var(--accent); animation: intro-blink 1s steps(1) infinite; }
+.term404-note { text-align: center; margin-top: 18px; color: var(--secondary); font-size: 14px; }
+@media (prefers-reduced-motion: no-preference) {
+  .term404-body p { animation: intro-rise .35s ease-out both; }
+  .term404-body .l2 { animation-delay: .35s; } .term404-body .l3 { animation-delay: .7s; }
+  .term404-body .l4 { animation-delay: .9s; } .term404-body .l5 { animation-delay: 1.15s; }
+}
+@media (prefers-reduced-motion: reduce) { .term404-cursor { animation: none; } }
